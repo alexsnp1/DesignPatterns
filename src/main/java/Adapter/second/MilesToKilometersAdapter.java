@@ -1,7 +1,7 @@
 package Adapter.second;
 
 public class MilesToKilometersAdapter implements Distance{
-    Miles miles = new Miles();
+    Miles miles;
 
     public MilesToKilometersAdapter(Miles miles) {
         this.miles = miles;
