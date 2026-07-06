@@ -1,7 +1,7 @@
 package Adapter.first;
 
 public class PdfToDocAdapter implements DocumentProcessor {
-    private PdfProcessor pdfProcessor = new PdfProcessor();
+    private PdfProcessor pdfProcessor;
 
     public PdfToDocAdapter(PdfProcessor pdfProcessor) {
         this.pdfProcessor = pdfProcessor;
